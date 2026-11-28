@@ -113,7 +113,7 @@ pip install "tycheon[report]"       # + the HTML risk report
 Foundation models are optional extras, so the base install stays small
 (`import tycheon.models` never imports torch): `tycheon[kronos]`, `[timesfm]`, `[chronos]`.
 The `serve` and `agents` extras depend on [Keelgate](https://github.com/anilatambharii/keelgate),
-`keelgate>=0.2,<0.3` from PyPI. The PyPI package is `tycheon` 0.6.1.
+`keelgate>=0.3,<0.4` from PyPI. `tycheon` 0.6.1 and earlier require an older Keelgate series.
 
 ## Quickstart
 

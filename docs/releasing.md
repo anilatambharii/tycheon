@@ -61,7 +61,7 @@ the tag triggers `Publish`.
 
 ## The Keelgate dependency
 
-The `agents` and `serve` extras declare `keelgate>=0.2,<0.3`, resolved from PyPI. After a release,
+The `agents` and `serve` extras declare `keelgate>=0.3,<0.4`, resolved from PyPI. After a release,
 check in a clean virtual environment that `pip install "tycheon[agents,report]==<version>"`
 installs, then run `examples/agentic_risk_review.py` and `keelgate eval run`.
 

@@ -1770,7 +1770,7 @@ wheels = [
 
 [[package]]
 name = "keelgate"
-version = "0.2.0"
+version = "0.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1780,9 +1780,9 @@ dependencies = [
     { name = "pyseto" },
     { name = "regopy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/64/93aab58e37a8336cfd192dbb9792b82656622572670e90afec6f84df95ca/keelgate-0.2.0.tar.gz", hash = "sha256:1d0bbf30dc4a646e43236dd1d168f837ed4b835edc592f69c3039d6c37b54721", size = 311841, upload-time = "2026-10-13T11:51:44.492Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/33/ead0a4c04bc22da304b7563f488364ebd69d7b94d564565a5efff596b2fb/keelgate-0.3.0.tar.gz", hash = "sha256:0a0648d26cf89fded3b9e2d73fee7930fcde19a8d12daa175ba12206b89039d0", size = 398078, upload-time = "2026-11-28T16:56:52.374Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/e9/ae2dc7149aba7b6b45bc2c733872567b9598c028664b839dfb5cfc0451e5/keelgate-0.2.0-py3-none-any.whl", hash = "sha256:901b2eed43f0d706a619b3e3e2212e0dff59526715b0a761c9c409f3714e5153", size = 229956, upload-time = "2026-10-13T11:51:42.451Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/ea/85623c9bff8ed7c254cab89661dc8a1cd1753dfd33c4f00d5b519081645b/keelgate-0.3.0-py3-none-any.whl", hash = "sha256:7a109ff6d77c40ab224bfa0686fea63fe6eb6745ba525c4c5ad0dff65811a802", size = 238952, upload-time = "2026-11-28T16:56:51.155Z" },
 ]
 
 [package.optional-dependencies]
@@ -4502,7 +4502,7 @@ wheels = [
 
 [[package]]
 name = "tycheon"
-version = "0.6.0"
+version = "0.6.1"
 source = { editable = "." }
 dependencies = [
     { name = "arch" },
@@ -4622,8 +4622,8 @@ requires-dist = [
     { name = "einops", marker = "extra == 'kronos'", specifier = ">=0.8,<1" },
     { name = "fastapi", marker = "extra == 'serve'", specifier = ">=0.115,<1" },
     { name = "huggingface-hub", marker = "extra == 'kronos'", specifier = ">=0.26,<1" },
-    { name = "keelgate", marker = "extra == 'agents'", specifier = ">=0.2,<0.3" },
-    { name = "keelgate", extras = ["mcp"], marker = "extra == 'serve'", specifier = ">=0.2,<0.3" },
+    { name = "keelgate", marker = "extra == 'agents'", specifier = ">=0.3,<0.4" },
+    { name = "keelgate", extras = ["mcp"], marker = "extra == 'serve'", specifier = ">=0.3,<0.4" },
     { name = "lightgbm", specifier = ">=4.5,<5" },
     { name = "matplotlib", marker = "extra == 'report'", specifier = ">=3.9,<4" },
     { name = "mcp", marker = "extra == 'serve'", specifier = ">=2.3,<3" },

@@ -108,7 +108,7 @@ See [ADR 0013](adr/0013-keelgate-0.2-and-outcome-metric-adapters.md).
 |---|---|
 | Agent evals | pytest suites (marker `eval`) on the real gateway with `keelgate.testing.FakeLLM`, not Keelgate's eval suites. |
 | Telemetry | The OpenTelemetry API, in `governance/_telemetry.py`. |
-| MCP over HTTP | stdio only. This was decided against an earlier Keelgate, whose HTTP transport shared one grant across callers; it has not been re-evaluated for 0.2.0. |
+| MCP over HTTP | stdio only. This was decided against an earlier Keelgate, whose HTTP transport shared one grant across callers; it has not been re-evaluated since. |
 
 ## Known limits
 
