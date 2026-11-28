@@ -27,8 +27,11 @@ evals and the pytest plugin. The declared dependencies and entry points are iden
    `keelgate.cloud`, `ApprovalBackend` or a custom `ApprovalStore`.
 3. **Keep every Linux defence:** the out-of-process Rego worker, the import order in
    `tycheon.governance`, the metrics worker, and `-p no:keelgate` in pytest. The release does not
-   change the policy engine or the `regopy` requirement, so nothing suggests the native-library
-   conflict described in 0013 is gone.
+   change the policy engine or the `regopy` requirement, and the native-library conflict in 0013
+   is still there. With Keelgate 0.3.0 and regopy 1.5.2 on WSL Ubuntu, importing a library after
+   `regopy` aborted in 10 of 10 runs for DuckDB and torch on Python 3.12.3 and 3.14.10, and for
+   matplotlib and arch on 3.14.10. matplotlib and arch on 3.12.3, and numpy, pandas, pyarrow and
+   scipy on both, did not abort.
 
 ## Consequences
 
