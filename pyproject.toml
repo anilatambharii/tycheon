@@ -117,7 +117,7 @@ serve = [
     "uvicorn[standard]>=0.32,<1",
     # Keelgate's MCP adapter needs mcp>=2.3, so this extra follows it (T0 pinned mcp<2).
     "mcp>=2.3,<3",
-    "keelgate[mcp]>=0.2,<0.3",
+    "keelgate[mcp]>=0.3,<0.4",
     "redis>=5.2,<9",
     "boto3>=1.35,<2",
 ]
@@ -129,7 +129,7 @@ report = [
 # src/tycheon/governance/ (enforced by tests/test_architecture.py).
 agents = [
     "tycheon[serve]",
-    "keelgate>=0.2,<0.3",
+    "keelgate>=0.3,<0.4",
 ]
 
 # Tycheon Cloud (proprietary, /ee). Never imported by src/tycheon. Postgres access is asyncpg

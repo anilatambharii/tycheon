@@ -35,4 +35,4 @@ enforces that, so a change to Keelgate's integration contract touches exactly on
 ## What is not adopted yet
 
 Agent evals run as Tycheon's own pytest suites, and tracing uses the OpenTelemetry API directly,
-although Keelgate 0.2.0 has `keelgate.evals` and `keelgate.telemetry`. See `docs/governance.md`.
+although Keelgate has had `keelgate.evals` and `keelgate.telemetry` since 0.2.0. See `docs/governance.md`.
