@@ -16,7 +16,7 @@ desk actually uses. Tycheon is that missing layer.
 
 **For research and risk analytics. Not investment advice.**
 
-> **Status: v0.6.1, alpha.** Try the [live demo](https://huggingface.co/spaces/AmbhariiLabs/tycheon-demo)
+> **Status: v0.6.2, alpha.** Try the [live demo](https://huggingface.co/spaces/AmbhariiLabs/tycheon-demo)
 > (precomputed, synthetic data). The library, a governed agentic risk review, a REST API and an
 > MCP server exist and are tested. **The evidence so far is synthetic: on the bundled series
 > no model, Kronos included, is distinguishable from the random walk, and we publish that**
