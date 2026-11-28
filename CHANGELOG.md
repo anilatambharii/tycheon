@@ -7,6 +7,21 @@ All notable changes to Tycheon are recorded here. The format follows
 
 For research and risk analytics. Not investment advice.
 
+## [0.6.2](https://github.com/anilatambharii/tycheon/compare/v0.6.1...v0.6.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** require Keelgate 0.3 ([8ffe667](https://github.com/anilatambharii/tycheon/commit/8ffe667e0285eb7ff44b2ed7fe56a01ce860f3e4))
+* **deps:** require Keelgate 0.3 ([82496e0](https://github.com/anilatambharii/tycheon/commit/82496e0808595085a449528ff8bea928331674be))
+
+
+### Documentation
+
+* record that the regopy conflict remains with Keelgate 0.3.0 ([65c4d76](https://github.com/anilatambharii/tycheon/commit/65c4d769b2fdeb10171dc892c892f197dc5e3cdb))
+* set README and CITATION.cff to 0.6.2 ahead of the release ([13439da](https://github.com/anilatambharii/tycheon/commit/13439da12148362641a154ff83f0d252caa6fee9))
+* set README and CITATION.cff to 0.6.2 ahead of the release ([d451abc](https://github.com/anilatambharii/tycheon/commit/d451abc582a90403fd5eff8d3bc93a2ba287dc86))
+
 ## [0.6.1](https://github.com/anilatambharii/tycheon/compare/v0.6.0...v0.6.1) (2026-11-28)
 
 
